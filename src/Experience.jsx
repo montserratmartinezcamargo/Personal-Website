@@ -17,7 +17,7 @@ function Experience() {
         Connected with RTX to learn more about aerospace and the workers experiences.
         Collaborated with other girls my age to debug and expand our knowledge and interest in computer science.
       </h4>
-      <h5>COSMOS, UC Irvine- Research Scholar, Cluster 8: Bioengineering</h5>
+      <h5>COSMOS, UC Irvine- Cluster 8: Bioengineering</h5>
       <h6>
         A month-long program focused on bioengineering and characterizing human skin organoids.
         Designed a 3D printed mesh and well plate using Fusion 360.
