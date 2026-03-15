@@ -1,0 +1,16 @@
+.nav-list {
+  display: flex;
+  justify-content: center;      
+  gap: 40px;      
+  padding: 0;
+}
+
+.nav-list a {
+  font-size: 24px;    
+  text-decoration: none;
+  color: rgb(71, 3, 55);
+}
+
+.nav-list a:hover {
+  color: rgb(179, 4, 144);
+}

@@ -1,0 +1,9 @@
+h1, h3, h5 {
+    font-size: 100px;
+    color: rgb(24, 1, 24);
+}
+
+h2, h4, h6 {
+    font-size: 50px;
+    color: rgb(62, 3, 62);
+}
