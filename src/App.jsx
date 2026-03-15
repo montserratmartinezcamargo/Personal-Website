@@ -1,10 +1,11 @@
 import './App.css'
-import supabase from "./supabase-client";
 import { Routes, Route } from "react-router-dom";
 import Home from "./Home";
 import Experience from "./Experience";
 import Contact from "./Contact";
 import NavBar from "./NavBar";
+import myImage from "./images/DSCN1883.jpg";
+// import supabase from "./supabase-client";
 
 
 function App() {
@@ -21,6 +22,9 @@ function App() {
         <Route path="/experiences" element={<Experience />} />
         <Route path="/contact" element={<Contact />} />
       </Routes>
+      <h8>
+        <img src={myImage} alt="Example" className="profilePic"/>
+      </h8>
 
     </>
 
